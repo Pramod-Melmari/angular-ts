@@ -1,0 +1,62 @@
+System information report:
+Current date and time: Thu Aug 20 12:38:23 IST 2026
+Logged-in user pramodmelmari
+Hostname: Pramods-MacBook-Air.local
+Current working directory /Users/pramodmelmari/downloads/sem1/softwareLab/assg_2
+Disk available
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s3s1   228Gi    17Gi    92Gi    16%    426k  966M    0%   /
+devfs            202Ki   202Ki     0Bi   100%     702     0  100%   /dev
+/dev/disk3s6     228Gi    20Ki    92Gi     1%       0  966M    0%   /System/Volumes/VM
+/dev/disk3s4     228Gi    15Gi    92Gi    14%    2.0k  966M    0%   /System/Volumes/Preboot
+/dev/disk3s2     228Gi   793Mi    92Gi     1%     330  966M    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   479Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   479Mi     2%      37  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   4.4Mi   479Mi     1%     106  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s1     228Gi   101Gi    92Gi    53%    1.1M  966M    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s3     228Gi    17Gi    92Gi    16%    459k  966M    0%   /System/Volumes/Update/mnt1
+Available memeory
+System uptime: 
+System information report:
+Current date and time: Thu Aug 20 17:17:16 IST 2026
+Logged-in user pramodmelmari
+Hostname: Mac.mshome.net
+Current working directory /Users/pramodmelmari/downloads/sem1/softwareLab/assg_2
+Disk available
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s3s1   228Gi    17Gi    90Gi    17%    426k  940M    0%   /
+devfs            200Ki   200Ki     0Bi   100%     693     0  100%   /dev
+/dev/disk3s6     228Gi   3.0Gi    90Gi     4%       3  940M    0%   /System/Volumes/VM
+/dev/disk3s4     228Gi    15Gi    90Gi    15%    2.0k  940M    0%   /System/Volumes/Preboot
+/dev/disk3s2     228Gi   793Mi    90Gi     1%     329  940M    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   479Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   479Mi     2%      37  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   4.4Mi   479Mi     1%     106  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s1     228Gi   100Gi    90Gi    53%    1.3M  940M    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk2s1     5.0Gi   2.1Gi   2.8Gi    43%      70   30M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s3     228Gi    17Gi    90Gi    17%    459k  940M    0%   /System/Volumes/Update/mnt1
+Available memeory
+System uptime: 
+System information report:
+Current date and time: Thu Aug 20 17:22:19 IST 2026
+Logged-in user pramodmelmari
+Hostname: Mac.mshome.net
+Current working directory /Users/pramodmelmari/downloads/sem1/softwareLab/assg_2
+Disk available
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s3s1   228Gi    17Gi    90Gi    17%    426k  940M    0%   /
+devfs            200Ki   200Ki     0Bi   100%     693     0  100%   /dev
+/dev/disk3s6     228Gi   3.0Gi    90Gi     4%       3  940M    0%   /System/Volumes/VM
+/dev/disk3s4     228Gi    15Gi    90Gi    15%    2.0k  940M    0%   /System/Volumes/Preboot
+/dev/disk3s2     228Gi   793Mi    90Gi     1%     329  940M    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   479Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   5.6Mi   479Mi     2%      37  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   4.4Mi   479Mi     1%     106  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s1     228Gi   100Gi    90Gi    53%    1.3M  940M    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk2s1     5.0Gi   2.1Gi   2.8Gi    43%      70   30M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s3     228Gi    17Gi    90Gi    17%    459k  940M    0%   /System/Volumes/Update/mnt1
+Available memeory
+System uptime: 

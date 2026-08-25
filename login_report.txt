@@ -1,0 +1,34 @@
+
+1. Currently Logged-in Users:
+pramodmelmari    console      20 Aug 10:42 
+pramodmelmari    ttys000      20 Aug 12:44 
+
+2. Login Time of Each User:
+User: pramodmelmari  Login Time: 20 Aug
+User: pramodmelmari  Login Time: 20 Aug
+
+3. Number of Logged-in Users:        2
+
+User pramodmelmari is currently logged in.
+
+5. Last 10 User Logins:
+pramodmelmari ttys000                         Thu 20 Aug 12:44   still logged in
+pramodmelmari ttys000                         Thu 20 Aug 11:05 - 11:05  (00:00)
+pramodmelmari console                         Thu 20 Aug 10:42   still logged in
+reboot time                                Thu 20 Aug 10:41
+shutdown time                              Thu 20 Aug 00:50
+pramodmelmari ttys000                         Wed 19 Aug 15:18 - 15:18  (00:00)
+pramodmelmari ttys000                         Tue 18 Aug 21:31 - 21:31  (00:00)
+pramodmelmari ttys000                         Tue 18 Aug 18:47 - 18:47  (00:00)
+pramodmelmari ttys000                         Tue 18 Aug 18:43 - 18:43  (00:00)
+pramodmelmari console                         Tue 18 Aug 18:38 - 00:50 (1+06:12)
+
+6. Number of Unique Users Who Logged In:        2
+
+7. Most Recent Logins:
+pramodmelmari ttys000                         Thu 20 Aug 12:44   still logged in
+pramodmelmari ttys000                         Thu 20 Aug 11:05 - 11:05  (00:00)
+pramodmelmari console                         Thu 20 Aug 10:42   still logged in
+reboot time                                Thu 20 Aug 10:41
+shutdown time                              Thu 20 Aug 00:50
+
