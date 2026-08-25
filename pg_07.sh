@@ -41,4 +41,4 @@ last -n 5 >> "$report"
 
 echo "" >> "$report"
 echo "Report generated successfully."
-echo "Saved as: $report"
+echo "Saved report as: $report"
